@@ -1,6 +1,6 @@
 # Todo:
 
-***-FIX mega refactor
+**- FIX mega refactor**
 
 ## FOR MORE CURSES:
 - ADD cursed screw clamps
@@ -9,8 +9,8 @@
 - ADD restricted sub mode: ask to leave, stand, change clothes or touch someone. (rests on room enter, detects answer, must have at least one other in the room)
 
 ## UTILITIES
-***- ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
-***- FIX improve refreshes by comparing old with current appearance or have a boolean that gets triggered
+**- ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains**
+**- FIX improve refreshes by comparing old with current appearance or have a boolean that gets triggered**
 
 - ADD current outfit and/or restraint lock
 - ADD prevent afking with random orders in silent
