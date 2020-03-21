@@ -1,6 +1,7 @@
 # Todo:
 
 - **FIX mega refactor with extension**
+- FIX adding owners/mistress/enforce must be a number
 
 ## FOR MORE CURSES:
 - ADD a simple kneel option
