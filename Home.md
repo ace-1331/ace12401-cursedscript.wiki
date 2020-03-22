@@ -3,6 +3,7 @@
 - **Singleton to have all var accessible whenever (cursedConf and msg data)**
 
 ## FOR MORE CURSES:
+- ADD speech restriction: no shouting or lessened shouting (!!/caps)
 - ADD functions related related to the meter (punished for orgasms, stuck on edge, stuck at 0)
 - ADD cursed item for any item id (need a fix for the caps first)
 - ADD speech restriction: name must come with insult/negative prefix or be banned
