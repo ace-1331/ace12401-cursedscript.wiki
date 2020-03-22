@@ -14,7 +14,7 @@
 
 ## UTILITIES
 - **ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains**
-- **FIX improve refreshes by comparing old with current appearance or have a boolean that gets triggered**
+- **FIX improve refreshes by comparing old with current appearance or have a boolean that gets triggered/DO NOT REFRESH WHILE IN WARDROBE**
 
 - ADD current outfit and/or restraint lock
 - ADD prevent afking with random orders in silent
