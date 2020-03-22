@@ -27,8 +27,8 @@
 - kneel
 - mute
 - banword [on/off] [the word itself]
-- banbegging
-- banfirstperson
+- banbegging [on/off]
+- banfirstperson [on/off]
 - clearbannedwords
 - mistress [on/off] [a member number]
 - enforce [on/off] [a member number]
