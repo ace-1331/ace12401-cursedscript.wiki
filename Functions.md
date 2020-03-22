@@ -1,7 +1,8 @@
 # All functions
+**Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 ## WEARER ONLY FUNCTIONS
 - help
-- issilent [on/off] //Note: all curse messages will be silent and only shown to the wearer
+- issilent //Note: all curse messages will be silent and only shown to the wearer
 - showstrikes
 - showmistresses
 - showowners
@@ -48,12 +49,12 @@
 - cursedscrews [on/off] 
 
 ## OWNER FUNCTIONS
-- cursedbelt [on/off]
-- onlyonpresence [on/off] //Note: disables the curse when your owner is not present
-- enforceentrymessage [on/off]
+- cursedbelt
+- onlyonpresence //Note: disables the curse when your owner is not present
+- enforceentrymessage
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
 - owner [on/off] [a member number]
 - asylum [nb of hours] //Note: can be decimal or negative
 - DEACTIVATED BY DEFAULT (Intense mode): forcedsay [sentence] //Note: all text after the word forcedsay will be taken
 - DEACTIVATED BY DEFAULT (Intense mode): say [sentence] //Note: all text after the word say will be taken
-- DEACTIVATED BY DEFAULT (Intense mode): fullblockchat [on/off]
+- DEACTIVATED BY DEFAULT (Intense mode): fullblockchat
