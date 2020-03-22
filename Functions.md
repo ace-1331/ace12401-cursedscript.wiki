@@ -25,28 +25,28 @@
 
 ## OWNER/MISTRESS FUNCTIONS
 - kneel
-- mute [on/off]
+- mute
 - banword [on/off] [the word itself]
-- banbegging [on/off]
-- banfirstperson [on/off]
+- banbegging
+- banfirstperson
 - clearbannedwords
 - mistress [on/off] [a member number]
 - enforce [on/off] [a member number]
-- cursedclothes [on/off]
-- cursedorgasms [on/off]
-- cursedspeech [on/off] //Note: enables the word bans in place
-- cursedlatex [on/off]
-- cursedcollar [on/off]
+- cursedclothes
+- cursedorgasms
+- cursedspeech //Note: enables the word bans in place
+- cursedlatex
+- cursedcollar
 - public [on/off] //Note: disables the public from using public functions
 - deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
-- cursedmittens [on/off]
-- cursedgag [on/off]
-- cursedblindfold [on/off]
-- cursedhood [on/off]
-- cursedearplugs [on/off]
-- curseddildogag [on/off]
-- cursedpanties [on/off] 
-- cursedscrews [on/off] 
+- cursedmittens
+- cursedgag 
+- cursedblindfold 
+- cursedhood
+- cursedearplugs
+- curseddildogag
+- cursedpanties 
+- cursedscrews 
 
 ## OWNER FUNCTIONS
 - cursedbelt
