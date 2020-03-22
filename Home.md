@@ -3,6 +3,7 @@
 - **Extract verifiers**
 - **Singleton to have all var accessible whenever (cursedConf and msg data)**
 - turn banned words similar to the way names are picked up
+- change on/off to switches
 
 ## FOR MORE CURSES:
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
