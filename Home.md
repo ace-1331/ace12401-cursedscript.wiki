@@ -1,6 +1,5 @@
 # Todo:
 - **Extract verifiers**
-- FIX adding owners/mistress/enforce must be a number
 
 ## FOR MORE CURSES:
 - ADD cursed item for any item id (need a fix for the caps first)
