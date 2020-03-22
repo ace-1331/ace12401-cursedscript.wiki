@@ -12,6 +12,7 @@
 - owner [on/off] [a member number]
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
+- draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 
 ## PUBLIC/MISTRESS/OWNER FUNCTIONS
 - enforce [on/off]
