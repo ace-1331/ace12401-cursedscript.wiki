@@ -3,9 +3,7 @@
 - FIX adding owners/mistress/enforce must be a number
 
 ## FOR MORE CURSES:
-- ADD a simple kneel/stand option
-- ADD cursed screw clamps
-- ADD cursed item for any item id
+- ADD cursed item for any item id (need a fix for the caps first)
 - ADD speech restriction: name must come with insult/negative prefix or be banned
 - ADD restricted sub mode: ask to leave, stand, change clothes or touch someone. (rests on room enter, detects answer, must have at least one other in the room)
 
