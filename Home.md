@@ -3,7 +3,7 @@
 - FIX adding owners/mistress/enforce must be a number
 
 ## FOR MORE CURSES:
-- ADD a simple kneel option
+- ADD a simple kneel/stand option
 - ADD cursed screw clamps
 - ADD cursed item for any item id
 - ADD speech restriction: name must come with insult/negative prefix or be banned
