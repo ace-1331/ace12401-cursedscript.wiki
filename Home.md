@@ -1,6 +1,5 @@
 # Todo:
-
-- **FIX mega refactor with extension**
+- **Extract verifiers**
 - FIX adding owners/mistress/enforce must be a number
 
 ## FOR MORE CURSES:
