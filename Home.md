@@ -16,7 +16,7 @@
 - **ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains**
 - **FIX improve refreshes by comparing old with current appearance or have a boolean that gets triggered**
 
-- ADD current outfit and/or restraint lock
+- ADD current outfit and/or restraint lock (take into account what is not worn + also add appearance)
 - ADD prevent afking with random orders in silent
 - ADD random msg for the kneel and edge and punish instead of only one
 - ADD a timer option for curses
