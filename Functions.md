@@ -27,7 +27,8 @@
 ## OWNER/MISTRESS FUNCTIONS
 - kneel
 - mute
-- banword [on/off] [the word itself]
+- cursedspeech //Note: enables the word bans in place
+- banword [on/off] [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
 - banfirstperson [on/off]
 - clearbannedwords
@@ -35,7 +36,6 @@
 - enforce [on/off] [a member number]
 - cursedclothes
 - cursedorgasms
-- cursedspeech //Note: enables the word bans in place
 - cursedlatex
 - cursedcollar
 - public [on/off] //Note: disables the public from using public functions
