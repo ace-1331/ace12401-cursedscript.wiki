@@ -1,4 +1,5 @@
 # All functions
+**Disclaimer: this list is kept up to date for the latest version, old versions may not content the same commands**
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 ## WEARER ONLY FUNCTIONS
 - help
@@ -49,6 +50,7 @@
 - cursedscrews 
 
 ## OWNER FUNCTIONS
+- lockappearance [all] //Note: without specifying "all" only restraints will be locked 
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
 - enforceentrymessage
