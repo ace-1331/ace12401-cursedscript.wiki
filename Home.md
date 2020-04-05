@@ -1,8 +1,8 @@
 # Todo:
 ## Improvements:
+- **Ignore local and global msg for compatibility**
 - **Send the msg object instead of using the box for whispers and global chat**
 - Extract verifiers
-- Singleton to have all var accessible whenever (cursedConf and msg data)
 - turn banned words similar to the way names are picked up
 - add option for locked restraints to block other stuff as well
 
