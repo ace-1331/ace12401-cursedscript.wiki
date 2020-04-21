@@ -48,6 +48,7 @@
 - curseddildogag
 - cursedpanties 
 - cursedscrews 
+- cursedpony
 
 ## OWNER FUNCTIONS
 - lockappearance [all] //Note: without specifying "all" only restraints will be locked 
