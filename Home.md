@@ -1,11 +1,8 @@
 # Todo:
 ## Improvements:
-- **Ignore local and global msg for compatibility**
-- **BLOCK LARP**
-- **Send the msg object instead of using the box for whispers and global chat**
-- Extract verifiers
+- **CHECK MSG ON reception INSTEAD**
 - turn banned words similar to the way names are picked up
-- add option for choosing punishment preset
+- **add option for choosing punishment preset**
 
 ## FOR MORE CURSES:
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
