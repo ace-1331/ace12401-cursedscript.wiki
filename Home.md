@@ -1,6 +1,6 @@
 # Todo:
 ## Improvements:
-- **CHECK MSG ON reception INSTEAD**
+- **CHECK MSG ON reception INSTEAD/self-commands get eaten**
 - turn banned words similar to the way names are picked up
 - **add option for choosing punishment preset**
 
