@@ -14,6 +14,7 @@
 - owner [on/off] [a member number]
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
+- punishmentcolor ["#colorcode"]
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
 
@@ -51,7 +52,7 @@
 - cursedpony
 
 ## OWNER FUNCTIONS
-- lockappearance [all] //Note: without specifying "all" only restraints will be locked 
+- lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
 - enforceentrymessage
@@ -61,3 +62,4 @@
 - DEACTIVATED BY DEFAULT (Intense mode): forcedsay [sentence] //Note: all text after the word forcedsay will be taken
 - DEACTIVATED BY DEFAULT (Intense mode): say [sentence] //Note: all text after the word say will be taken
 - DEACTIVATED BY DEFAULT (Intense mode): fullblockchat
+- DEACTIVATED BY DEFAULT (Intense mode): lockowner //Note: disables the ability to break a trial/collar
