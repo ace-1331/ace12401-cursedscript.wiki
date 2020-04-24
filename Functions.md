@@ -1,6 +1,8 @@
 # All functions
 **Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands**
+
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
+
 ## WEARER ONLY FUNCTIONS
 - help
 - issilent //Note: all curse messages will be silent and only shown to the wearer
@@ -53,7 +55,7 @@
 
 ## OWNER FUNCTIONS
 - **NEW:** disablepunishments
-- lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
+- **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
 - enforceentrymessage
