@@ -3,7 +3,6 @@
 - **CHECK MSG ON reception INSTEAD/self-commands get eaten**
 - **add option for choosing punishment preset**
 - **fix appearance lock lag**
-- **shared belt**
 - **display name for curse and actions**
 - add titles dynamically and choose a name for enforced (major revamp)
 - forced whitelist/friendlist
