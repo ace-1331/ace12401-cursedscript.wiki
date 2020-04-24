@@ -17,6 +17,7 @@
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
 - **NEW:** punishmentcolor ["#colorcode"]
+- **NEW:** forwardall //Note: all sent whispers will be displayed to you.
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
 
@@ -54,6 +55,7 @@
 - **NEW:** cursedpony
 
 ## OWNER FUNCTIONS
+- **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - **NEW:** disablepunishments
 - **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
@@ -68,3 +70,4 @@
 - **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
 - **NEW:** **Intense mode**: enablesound
 - **NEW:** **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
+- **NEW:** **Intense mode**: maid //Note: Removes main hall maid release option
