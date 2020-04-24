@@ -52,6 +52,7 @@
 - cursedpony
 
 ## OWNER FUNCTIONS
+*NEW*-disablepunishments
 - lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
@@ -63,3 +64,5 @@
 - DEACTIVATED BY DEFAULT (Intense mode): say [sentence] //Note: all text after the word say will be taken
 - DEACTIVATED BY DEFAULT (Intense mode): fullblockchat
 - DEACTIVATED BY DEFAULT (Intense mode): lockowner //Note: disables the ability to break a trial/collar
+*NEW*- DEACTIVATED BY DEFAULT (Intense mode): enablesound
+*NEW*- DEACTIVATED BY DEFAULT (Intense mode): sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
