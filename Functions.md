@@ -1,5 +1,5 @@
 # All functions
-**Disclaimer: this list is kept up to date for the latest version, old versions may not content the same commands**
+**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands**
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 ## WEARER ONLY FUNCTIONS
 - help
@@ -14,7 +14,7 @@
 - owner [on/off] [a member number]
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
-- punishmentcolor ["#colorcode"]
+- **NEW:** punishmentcolor ["#colorcode"]
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
 
@@ -49,10 +49,10 @@
 - curseddildogag
 - cursedpanties 
 - cursedscrews 
-- cursedpony
+- **NEW:** cursedpony
 
 ## OWNER FUNCTIONS
-*NEW*-disablepunishments
+- **NEW:** disablepunishments
 - lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
@@ -60,9 +60,9 @@
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
 - owner [on/off] [a member number]
 - asylum [nb of hours] //Note: can be decimal or negative
-- DEACTIVATED BY DEFAULT (Intense mode): forcedsay [sentence] //Note: all text after the word forcedsay will be taken
-- DEACTIVATED BY DEFAULT (Intense mode): say [sentence] //Note: all text after the word say will be taken
-- DEACTIVATED BY DEFAULT (Intense mode): fullblockchat
-- DEACTIVATED BY DEFAULT (Intense mode): lockowner //Note: disables the ability to break a trial/collar
-*NEW*- DEACTIVATED BY DEFAULT (Intense mode): enablesound
-*NEW*- DEACTIVATED BY DEFAULT (Intense mode): sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
+- **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken
+- **Intense mode**: say [sentence] //Note: all text after the word say will be taken
+- **Intense mode**: fullblockchat
+- **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
+- **NEW:** **Intense mode**: enablesound
+- **NEW:** **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
