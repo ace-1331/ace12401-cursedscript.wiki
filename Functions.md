@@ -17,6 +17,7 @@
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
 - **NEW:** punishmentcolor ["#colorcode"]
+- **NEW:** speechreport
 - **NEW:** forwardall //Note: all sent whispers will be displayed to you.
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
