@@ -23,4 +23,3 @@
 - ADD a timer option for curses
 - ADD shared item/slots for multiple users whether they are owners/mistresses or not
 - ADD produce a report for the owner about the strikes
-- ADD remove,add,substract strikes
