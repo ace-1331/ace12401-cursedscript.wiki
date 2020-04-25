@@ -30,6 +30,8 @@
 - help
 
 ## OWNER/MISTRESS FUNCTIONS
+- **NEW:** showstrikes
+- **NEW:** changestrikes [+/- nb strikes]
 - kneel
 - mute
 - cursedspeech //Note: enables the word bans in place
