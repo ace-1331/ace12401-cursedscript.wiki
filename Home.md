@@ -4,15 +4,16 @@
 - **add option for choosing punishment preset**
 - **fix appearance lock lag**
 - **display name for curse and actions**
-- add titles dynamically and choose a name for enforced (major revamp)
-- forced whitelist/friendlist
 
 ## FOR MORE CURSES:
+- ADD any item you apply is applied to you
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
 - **ADD functions related related to the meter (punished for orgasms, stuck on edge, stuck at 0)**
 - ADD cursed item for any item id (need a fix for the caps first or compare to Asset)
 - ADD speech restriction: name must come with insult/negative prefix or be banned
 - ADD restricted sub mode: ask to leave, stand, change clothes or touch someone. (rests on room enter, detects answer, must have at least one other in the room)
+- ADD add titles dynamically and choose a name for enforced (major revamp)
+- ADD forced whitelist/friendlist
 
 ## UTILITIES
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
