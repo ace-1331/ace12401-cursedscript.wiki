@@ -61,13 +61,13 @@
 - **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
-- enforceentrymessage
+- enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
 - owner [on/off] [a member number]
 - asylum [nb of hours] //Note: can be decimal or negative
-- **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken
-- **Intense mode**: say [sentence] //Note: all text after the word say will be taken
-- **Intense mode**: fullblockchat
+- **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
+- **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
+- **Intense mode**: fullblockchat //Note: blocks the wearer from sending normal chat messages
 - **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
 - **NEW:** **Intense mode**: enablesound
 - **NEW:** **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
