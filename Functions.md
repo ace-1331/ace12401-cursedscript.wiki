@@ -3,8 +3,6 @@
 
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 
-*Nickname/rename functions are currently only in the pre-release*
-
 ## WEARER ONLY FUNCTIONS
 - help
 - issilent //Note: all curse messages will be silent and only shown to the wearer
@@ -13,9 +11,10 @@
 - showowners
 - showenforced
 - showblacklist
+- **NEW:** shownicknames
 - blacklist [on/off] [a member number]
 - mistress [on/off] [a member number]
-- owner [on/off] [a member number]
+- owner [on/off] [a member number] //Note: your official owner in the club is an owner by default on startup
 - changecommandchar [! / & / $ / #]
 - changeidentifier [new identifier]
 - **NEW:** punishmentcolor ["#colorcode"]
@@ -23,6 +22,8 @@
 - **NEW:** forwardall //Note: all sent whispers will be displayed to you.
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
+- **NEW:** **Intense mode**: nickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
+- **NEW:** **Intense mode**: deletenickname [MemberNumber]
 
 ## PUBLIC/MISTRESS/OWNER FUNCTIONS
 - enforce [on/off]
@@ -30,6 +31,9 @@
 - edge
 - asylumtimeleft
 - help
+- **NEW:** **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
+- **NEW:** **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
+- **NEW:** **Intense mode**: allownickname
 
 ## OWNER/MISTRESS FUNCTIONS
 - **NEW:** showstrikes
@@ -58,12 +62,13 @@
 - cursedpanties 
 - cursedscrews 
 - cursedpony
-- **NEW:** **Intense mode**: rename [Name] //Note: mistresses can only change their own name for the wearer
+- **NEW:** **Intense mode**: mnickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
+- **NEW:** **Intense mode**: nickname [Number]
 
 ## OWNER FUNCTIONS
 - **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - **NEW:** disablepunishments
-- **NEW:** **Intense mode**: nickname [MemberNumber] [Name] //Note: owners can give a nickname to anyone (wearer, themselves, etc.)
+- **NEW:** **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
 - **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
