@@ -3,6 +3,8 @@
 
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 
+**More on nicknames: [here](https://github.com/ace-1331/ace12401-cursedscript/wiki/Nicknames)**
+
 ## WEARER ONLY FUNCTIONS
 - help
 - issilent //Note: all curse messages will be silent and only shown to the wearer
