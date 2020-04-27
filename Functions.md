@@ -3,6 +3,8 @@
 
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 
+*Nickname/rename functions are currently only in the pre-release*
+
 ## WEARER ONLY FUNCTIONS
 - help
 - issilent //Note: all curse messages will be silent and only shown to the wearer
@@ -55,11 +57,13 @@
 - curseddildogag
 - cursedpanties 
 - cursedscrews 
-- **NEW:** cursedpony
+- cursedpony
+- **NEW:** **Intense mode**: rename [Name] //Note: mistresses can only change their own name for the wearer
 
 ## OWNER FUNCTIONS
 - **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - **NEW:** disablepunishments
+- **NEW:** **Intense mode**: nickname [MemberNumber] [Name] //Note: owners can give a nickname to anyone (wearer, themselves, etc.)
 - **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
 - cursedbelt
 - onlyonpresence //Note: disables the curse when your owner is not present
