@@ -9,7 +9,7 @@
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
 - **ADD functions related related to the meter (punished for orgasms, stuck on edge, stuck at 0)**
 - ADD cursed item for any item id (need a fix for the caps first or compare to Asset)
-- ADD speech restriction: name must come with insult/negative prefix or be banned
+- ADD speech restriction: name must come with insult/negative prefix
 - ADD restricted sub mode: ask to leave, stand, change clothes or touch someone. (rests on room enter, detects answer, must have at least one other in the room)
 - ADD add titles dynamically and choose a name for enforced (major revamp)
 - ADD forced whitelist/friendlist
