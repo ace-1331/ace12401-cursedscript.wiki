@@ -10,3 +10,4 @@
 * Sending on the wearer's behalf: "Forcedsay" will send the message as the wearer automatically.
 
 **NOTE: speech restrictions do not apply to OOC**
+**Note: see the speechreport command for details about your current speech restrictions**
