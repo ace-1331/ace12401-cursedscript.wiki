@@ -4,6 +4,8 @@ Nicknames are names the wearer will see on their screen. The actions will also r
 
 At the core, anyone can send a command to block themselves from being given a nickname. Otherwise, anyone can give themselves a nickname for the wearer to see. The priority goes as follows: wearer (0), public (1), mistress (2), owner(3), blocked (4). The wearer, their mistresses and owners can give any member number a nickname, however, the priority level indicates who can delete or change it. However, anyone has top priority over their own name excluding the wearer.
 
+Note: blacklisted member numbers cannot have their nickname displayed.
+
 In other words, here are all the use cases:
 
 - If an owner sets a nickname for #12401 with the command "onickname", only another owner can change/delete it or #12401 themselves.
