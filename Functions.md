@@ -1,5 +1,5 @@
 # All functions
-**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands**
+**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release**
 
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 
@@ -34,6 +34,7 @@
 - edge
 - asylumtimeleft
 - help
+- **NEW:** readnote
 - **NEW:** **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
 - **NEW:** **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
 - **NEW:** **Intense mode**: allownickname
@@ -71,6 +72,7 @@
 
 ## OWNER FUNCTIONS
 - **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
+- **NEW:** note //Note: this attaches a note anyone can read to the wearer
 - **NEW:** disablepunishments
 - **NEW:** **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
 - **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
