@@ -16,6 +16,7 @@
 - ADD reflect items mode
 
 ## UTILITIES
+- **ADD plugin curse parser**
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
 - ADD prevent afking with random orders in silent
 - ADD random msg for the kneel and edge and punish instead of only one
