@@ -13,6 +13,7 @@
 - showowners
 - showenforced
 - showblacklist
+- **NEW:** configreport
 - **NEW:** shownicknames
 - blacklist [on/off] [a member number]
 - mistress [on/off] [a member number]
