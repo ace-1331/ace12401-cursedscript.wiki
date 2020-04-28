@@ -12,7 +12,7 @@
 ## Modes
 **Normal version**: This version does not contain anything that can restrain your accessibility to certain features. It will also never contain anything that modifies any of the data the club uses. Therefore, it is deemed safe for use as you will always have control if something goes wrong.
 
-**Intense version**: This version contains "riskier" features. These include things that would block certain features like the maids, breaking one's collar, etc. If intense mode is turned off, not even the wearer's owner can do anything about it.
+**Intense version**: This version contains "riskier" features. These include things that would block certain features like the maids, breaking one's collar, etc. If intense mode is turned off, not even the wearer's owner can do anything about it. I recommend only selecting members you trust as your owners if you are to use this version.
 
 
 ## Permissions
