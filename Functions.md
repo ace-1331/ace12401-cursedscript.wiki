@@ -44,7 +44,7 @@
 - **NEW:** changestrikes [+/- nb strikes]
 - kneel
 - mute
-- **NEW: ** cursereport
+- **NEW:** cursereport
 - speech //Note: enables the word bans in place
 - banword [on/off] [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
