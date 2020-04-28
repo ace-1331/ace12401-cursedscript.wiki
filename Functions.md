@@ -3,7 +3,7 @@
 
 **Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
 
-**More on nicknames: [here](https://github.com/ace-1331/ace12401-cursedscript/wiki/Nicknames)**
+**Old function names are still valid at the moment, though this list reflects the newer and shortened ones**
 
 ## WEARER ONLY FUNCTIONS
 - help
@@ -18,8 +18,8 @@
 - blacklist [on/off] [a member number]
 - mistress [on/off] [a member number]
 - owner [on/off] [a member number] //Note: your official owner in the club is an owner by default on startup
-- changecommandchar [! / & / $ / #]
-- changeidentifier [new identifier]
+- commandchar [! / & / $ / #]
+- identifier [new identifier]
 - **NEW:** punishmentcolor ["#colorcode"]
 - **NEW:** speechreport
 - **NEW:** forwardall //Note: all sent whispers will be displayed to you.
@@ -45,46 +45,44 @@
 - kneel
 - mute
 - **NEW: ** cursereport
-- cursedspeech //Note: enables the word bans in place
+- speech //Note: enables the word bans in place
 - banword [on/off] [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
 - banfirstperson [on/off]
-- clearbannedwords
 - mistress [on/off] [a member number]
 - enforce [on/off] [a member number]
-- cursedclothes
-- cursedorgasms
-- cursedlatex
-- cursedcollar
+- naked
+- vibes
+- latex
+- collar
 - public [on/off] //Note: disables the public from using public functions
 - deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
-- cursedmittens
-- cursedgag 
-- cursedblindfold 
-- cursedhood
-- cursedearplugs
-- curseddildogag
-- cursedpanties 
-- cursedscrews 
-- cursedpony
+- mittens
+- gag 
+- blindfold 
+- hood
+- earplugs
+- dildogag
+- panties 
+- screws 
+- pony
 - **NEW:** **Intense mode**: mnickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
-- **NEW:** **Intense mode**: nickname [Number]
 
 ## OWNER FUNCTIONS
 - **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - **NEW:** note //Note: this attaches a note anyone can read to the wearer
 - **NEW:** disablepunishments
 - **NEW:** **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
-- **DISABLED:** lockappearance [all] //Note: without specifying "all" only restraints will be locked, currently disabled
-- cursedbelt
+- belt
 - onlyonpresence //Note: disables the curse when your owner is not present
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
+- clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
 - owner [on/off] [a member number]
 - asylum [nb of hours] //Note: can be decimal or negative
 - **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
-- **Intense mode**: fullblockchat //Note: blocks the wearer from sending normal chat messages
+- **Intense mode**: fullmute //Note: blocks the wearer from sending normal chat messages
 - **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
 - **NEW:** **Intense mode**: enablesound
 - **NEW:** **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
