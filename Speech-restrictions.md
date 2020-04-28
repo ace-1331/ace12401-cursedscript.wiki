@@ -6,7 +6,7 @@
 * Banning words: first person and begging are presets to make it simpler, the whole list can be cleared permanently or turned off temporarily.
 * Forcing a name to be said with miss/mistress in front
 * Giving an entry message. This is a message that must be said when entering a room. As long as it is the first message sent, no matter when that is, it works.
-* say: will force the wearer to send a message "willingly"
-* forcedsay: will send the message as the wearer automatically.
+* Making someone say something: "Say" will force the wearer to send a message "willingly"
+* Sending on the wearer's behalf: "Forcedsay" will send the message as the wearer automatically.
 
 **NOTE: speech restrictions do not apply to OOC**
