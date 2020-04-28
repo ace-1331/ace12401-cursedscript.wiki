@@ -1,0 +1,11 @@
+## Many speech restrictions can be given to the wearer, some require the intense version as they are quite intrusive.
+
+* Muting: will be punished when trying to say something
+* Complete mute (will not be able to send ANY normal chat message)
+* Sound: This forces the wearer to say a given sound. Any pattern for as long as the letters are in order. Therefore if your sound is "Meow" this is a valid message: "Me..ow? meeeow! mmeooowwwwwww?! meow. me.. oo..w ~"
+* Banning words: first person and begging are presets to make it simpler, the whole list can be cleared permanently or turned off temporarily.
+* Forcing a name to be said with miss/mistress in front
+* Giving an entry message. This is a message that must be said when entering a room. As long as it is the first message sent, no matter when that is, it works.
+
+
+**NOTE: speech restrictions do not apply to OOC**
