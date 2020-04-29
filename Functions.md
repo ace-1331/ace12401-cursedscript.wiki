@@ -1,3 +1,5 @@
+# MANY FUNCTIONS HAVE BEEN SIMPLIFIED IN 1.1.2 PLEASE UPDATE TO THE LATEST VERSION AS MOST FUNCTIONS WILL NOT WORK USING THE COMMAND IN THIS WIKI. Otherwise, do #name help for your version's commands
+
 # All functions
 **Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release**
 
