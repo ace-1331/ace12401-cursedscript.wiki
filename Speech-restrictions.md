@@ -1,5 +1,7 @@
 ## Many speech restrictions can be given to the wearer, some require the intense version as they are quite intrusive.
 
+**NOTE: starting in 1.1.3 and over, messages containing transgressions will not be sent**
+
 * Muting: will be punished when trying to say something
 * Complete mute (will not be able to send ANY normal chat message)
 * Sound: This forces the wearer to say a given sound. Any pattern for as long as the letters are in order. Therefore if your sound is "Meow" this is a valid message: "Me..ow? meeeow! mmeooowwwwwww?! meow. me.. oo..w ~"
