@@ -1,9 +1,12 @@
-# MANY FUNCTIONS HAVE BEEN SIMPLIFIED IN 1.1.2 PLEASE UPDATE TO THE LATEST VERSION AS MOST FUNCTIONS WILL NOT WORK USING THE COMMAND IN THIS WIKI. Otherwise, do #name help for your version's commands
+## MANY FUNCTIONS HAVE BEEN SIMPLIFIED IN 1.1.2 PLEASE UPDATE TO THE LATEST VERSION AS MOST FUNCTIONS WILL NOT WORK USING THE COMMAND IN THIS WIKI. Otherwise, do #name help for your version's commands
+
+## In 1.1.3, the following commands no longer need the on/off parameter: owner, mistress,blacklist, enforce. Also, the wearer will have their commands eaten by the curse.
+***
 
 # All functions
 **Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release**
 
-**Note: functions that are meant to be turned on/off are switches, calling it again will turn it off**
+**Note: most functions are meant to be switches, calling it again with the same parameter will turn it off**
 
 **Old function names are still valid at the moment, though this list reflects the newer and shortened ones**
 
@@ -22,6 +25,7 @@
 - owner [on/off] [a member number] //Note: your official owner in the club is an owner by default on startup
 - commandchar [! / & / $ / #]
 - identifier [new identifier]
+- **BETA V1.1.3:** savecolors
 - **NEW:** punishmentcolor ["#colorcode"]
 - **NEW:** speechreport
 - **NEW:** forwardall //Note: all sent whispers will be displayed to you.
@@ -42,6 +46,7 @@
 - **NEW:** **Intense mode**: allownickname
 
 ## OWNER/MISTRESS FUNCTIONS
+- **BETA V1.1.3:** savecolors
 - **NEW:** showstrikes
 - **NEW:** changestrikes [+/- nb strikes]
 - kneel
