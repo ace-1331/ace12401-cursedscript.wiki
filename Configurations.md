@@ -4,6 +4,7 @@
 * Activated only when mistresses/owners are there, only when they are not there or at all times
 * Disabling auto punishments
 * Choosing the color of the punishment restraints
+* Saving the currently applied colors so that curse items will respect your color code
 * Making all messages silent (Do not disturb mode)
 * Changing the character and name to be called by (ie: #ace to !bunny)
 * Forwarding all whispers sent to others to the wearer
