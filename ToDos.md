@@ -1,11 +1,10 @@
 # Todo:
 ## Improvements:
-- **CHECK MSG ON reception INSTEAD/self-commands get eaten**
+- **CHECK MSG ON reception INSTEAD**
 - **add option for choosing punishment preset**
 - **fix appearance lock lag**
 
 ## FOR MORE CURSES:
-- ADD any item you apply is applied to you
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
 - **ADD functions related related to the meter (punished for orgasms, stuck on edge, stuck at 0)**
 - ADD cursed item for any item id (need a fix for the caps first or compare to Asset)
