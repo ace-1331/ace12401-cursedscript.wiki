@@ -1,6 +1,4 @@
 ## MANY FUNCTIONS HAVE BEEN SIMPLIFIED IN 1.1.2 PLEASE UPDATE TO THE LATEST VERSION AS MOST FUNCTIONS WILL NOT WORK USING THE COMMAND IN THIS WIKI. Otherwise, do #name help for your version's commands
-
-## In 1.1.3, the following commands no longer need the on/off parameter: owner, mistress,blacklist, enforce. Also, the wearer will have their commands eaten by the curse.
 ***
 
 # All functions
@@ -20,12 +18,12 @@
 - showblacklist
 - **NEW:** configreport
 - **NEW:** shownicknames
-- blacklist [on/off] [a member number]
-- mistress [on/off] [a member number]
-- owner [on/off] [a member number] //Note: your official owner in the club is an owner by default on startup
+- blacklist [a member number]
+- mistress [a member number]
+- owner [a member number] //Note: your official owner in the club is an owner by default on startup
 - commandchar [! / & / $ / #]
 - identifier [new identifier]
-- **BETA V1.1.3:** savecolors
+- **NEW:** savecolors
 - **NEW:** punishmentcolor ["#colorcode"]
 - **NEW:** speechreport
 - **NEW:** forwardall //Note: all sent whispers will be displayed to you.
@@ -35,7 +33,7 @@
 - **NEW:** **Intense mode**: deletenickname [MemberNumber]
 
 ## PUBLIC/MISTRESS/OWNER FUNCTIONS
-- enforce [on/off]
+- enforce
 - punish
 - edge
 - asylumtimeleft
@@ -46,23 +44,23 @@
 - **NEW:** **Intense mode**: allownickname
 
 ## OWNER/MISTRESS FUNCTIONS
-- **BETA V1.1.3:** savecolors
+- **NEW:** savecolors
 - **NEW:** showstrikes
 - **NEW:** changestrikes [+/- nb strikes]
 - kneel
 - mute
 - **NEW:** cursereport
 - speech //Note: enables the word bans in place
-- banword [on/off] [the word itself] //Note: Don't forget to enable them first! (See command above)
+- banword [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
 - banfirstperson [on/off]
-- mistress [on/off] [a member number]
-- enforce [on/off] [a member number]
+- mistress [a member number]
+- enforce [a member number]
 - naked
 - vibes
 - latex
 - collar
-- public [on/off] //Note: disables the public from using public functions
+- public //Note: disables the public from using public functions
 - deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
 - mittens
 - gag 
@@ -85,7 +83,7 @@
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
-- owner [on/off] [a member number]
+- owner [a member number]
 - asylum [nb of hours] //Note: can be decimal or negative
 - **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
