@@ -33,7 +33,7 @@
 - **NEW:** **Intense mode**: deletenickname [MemberNumber]
 
 ## PUBLIC/MISTRESS/OWNER FUNCTIONS
-- enforce
+- respect
 - punish
 - edge
 - asylumtimeleft
