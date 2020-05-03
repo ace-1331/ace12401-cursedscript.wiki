@@ -2,7 +2,6 @@
 ## Improvements:
 - **CHECK MSG ON reception INSTEAD**
 - **add option for choosing punishment preset**
-- **fix appearance lock lag**
 
 ## FOR MORE CURSES:
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
@@ -15,9 +14,7 @@
 - ADD reflect items mode
 
 ## UTILITIES
-- **ADD plugin curse parser**
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
-- ADD prevent afking with random orders in silent
 - ADD random msg for the kneel and edge and punish instead of only one
 - ADD a timer option for curses (custom log)
 - ADD shared item/slots for multiple users whether they are owners/mistresses or not
