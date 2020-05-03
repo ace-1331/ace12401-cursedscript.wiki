@@ -1,4 +1,7 @@
 # Todo:
+
+These are not priority items, but are in the backlog. If you want to contribute and do one of these, feel free to ask me first.
+
 ## Improvements:
 - **CHECK MSG ON reception INSTEAD**
 - **add option for choosing punishment preset**
