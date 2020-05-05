@@ -5,11 +5,12 @@
 * Muting: will be punished when trying to say something
 * Complete mute (will not be able to send ANY normal chat message)
 * Sound: This forces the wearer to say a given sound. Any pattern for as long as the letters are in order. Therefore if your sound is "Meow" this is a valid message: "Me..ow? meeeow! mmeooowwwwwww?! meow. me.. oo..w ~"
-* Banning words: first person and begging are presets to make it simpler, the whole list can be cleared permanently or turned off temporarily.
+* Banning words: first person and begging are presets to make it simpler, the whole list can be cleared permanently or turned off temporarily. Singular words can be added. The whole list can be turned off without deleting it with #name speech command. It is turned on and empty by default.
 * Forcing a name to be said with miss/mistress in front
 * Giving an entry message. This is a message that must be said when entering a room. As long as it is the first message sent, no matter when that is, it works.
 * Making someone say something: "Say" will force the wearer to send a message "willingly"
 * Sending on the wearer's behalf: "Forcedsay" will send the message as the wearer automatically.
+* Banning use of contractions like "I'll, she'll, won't".
 
 **NOTE: speech restrictions do not apply to OOC**
 **Note: see the speechreport command for details about your current speech restrictions**
