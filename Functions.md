@@ -9,28 +9,33 @@
 **Old function names are still valid at the moment, though this list reflects the newer and shortened ones**
 
 ## WEARER ONLY FUNCTIONS
+### Information
 - help
-- issilent //Note: all curse messages will be silent and only shown to the wearer
 - showstrikes
 - showmistresses
 - showowners
 - showenforced
 - showblacklist
-- **NEW:** configreport
-- **NEW:** shownicknames
-- blacklist [a member number]
+- configreport
+- shownicknames
+- speechreport
+### Configurations
+- **NEW:** wardrobev2 //Note: this enables the enhanced appearance menu
+- **NEW:** isclassic //Note: The curse will send messages containing transgressions along with the punishment
+- issilent //Note: all curse messages will be silent and only shown to the wearer
+- forwardall //Note: all sent whispers will be displayed to you.
+- blacklist [a member number] //Note: this blacklist is strictly for the curse and is different than the in-club one
 - mistress [a member number]
-- owner [a member number] //Note: your official owner in the club is an owner by default on startup
+- owner [a member number] //Note: your official owner in the club is an owner by default on load
 - commandchar [! / & / $ / #]
 - identifier [new identifier]
-- **NEW:** savecolors
-- **NEW:** punishmentcolor ["#colorcode"]
-- **NEW:** speechreport
-- **NEW:** forwardall //Note: all sent whispers will be displayed to you.
+- punishmentcolor [#colorcode]
+- **NEW:** savecolors //Note: this save your current colors to have the curse reapply them
+### Other
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
-- **NEW:** **Intense mode**: nickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
-- **NEW:** **Intense mode**: deletenickname [MemberNumber]
+- **Intense mode**: nickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
+- **Intense mode**: deletenickname [MemberNumber]
 
 ## PUBLIC/MISTRESS/OWNER FUNCTIONS
 - respect
@@ -38,30 +43,35 @@
 - edge
 - asylumtimeleft
 - help
-- **NEW:** readnote
-- **NEW:** **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
-- **NEW:** **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
-- **NEW:** **Intense mode**: allownickname
+- readnote
+- **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
+- **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
+- **Intense mode**: allownickname
 
 ## OWNER/MISTRESS FUNCTIONS
-- **NEW:** savecolors
-- **NEW:** showstrikes
-- **NEW:** changestrikes [+/- nb strikes]
+### Basic
 - kneel
-- mute
-- **NEW:** cursereport
+- savecolors //Note: this save your current colors to have the curse reapply them
+- showstrikes
+- changestrikes [+/- nb strikes]
+- cursereport
+- mistress [a member number]
+- enforce [a member number]
+- public //Note: disables the public from using public functions
+- deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
+- **Intense mode**: mnickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
+### Speech
 - speech //Note: enables the word bans in place
 - banword [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
 - banfirstperson [on/off]
-- mistress [a member number]
-- enforce [a member number]
+- **NEW:** contractions //Note: disabled the use of contractions like I'll, she'll won't.
+### Curses
 - naked
 - vibes
 - latex
 - collar
-- public //Note: disables the public from using public functions
-- deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
+- mute
 - mittens
 - gag 
 - blindfold 
@@ -71,24 +81,29 @@
 - panties 
 - screws 
 - pony
-- **NEW:** **Intense mode**: mnickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
-
 ## OWNER FUNCTIONS
-- **NEW:** restrainplay //Note: this prevents the wearer from changing their mistresses/owners
-- **NEW:** note //Note: this attaches a note anyone can read to the wearer
-- **NEW:** disablepunishments
-- **NEW:** **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
-- belt
+### Basic
+- note //Note: this attaches a note anyone can read to the wearer
+- **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
+- asylum [nb of hours] //Note: can be decimal or negative
+- owner [a member number]
+### Configurations
+- **NEW:** fullpublic //Note: turns mistress functions into public functions
+- **NEW:** afk //Note: punishes the wearer for being afk if the afk timer is activated
+- restrainplay //Note: this prevents the wearer from changing their mistresses/owners
+- disablepunishments //Note: disables the curse-given punishments
 - onlyonpresence //Note: disables the curse when your owner is not present
+- **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
+- **Intense mode**: maid //Note: Removes main hall maid release option
+- **NEW - Intense mode**: leash //Note: turns on "leashing" so any owner can triple beep the user to force-pull then into a room
+### Speech
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
-- owner [a member number]
-- asylum [nb of hours] //Note: can be decimal or negative
 - **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: fullmute //Note: blocks the wearer from sending normal chat messages
-- **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
-- **NEW:** **Intense mode**: enablesound
-- **NEW:** **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
-- **NEW:** **Intense mode**: maid //Note: Removes main hall maid release option
+- **Intense mode**: enablesound
+- **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
+### Curses
+- belt
