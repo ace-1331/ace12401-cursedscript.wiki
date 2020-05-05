@@ -26,7 +26,7 @@
 
 **Public (All-time)**: Anyone besides the wearer, active at all time. These are mostly utilities like the help or block nickname commands that always need to be available
 
-**Mistresses**: They have power over the wearer and can activate various curses. They are one step below owners and have less "configuration" options for the wearer. See the page about functions for more details.
+**Mistresses**: They have power over the wearer and can activate various curses. They are one step below owners and have less "configuration" options for the wearer. See the page about functions for more details. An owner can turn mistress functions into public functions.
 
 **Owners**: They have full power over the wearer's curse. The only functions they do not have access to are the wearer functions. See the page about functions for more details.
 
