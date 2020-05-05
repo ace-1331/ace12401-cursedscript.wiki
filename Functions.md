@@ -81,6 +81,8 @@
 - panties 
 - screws 
 - pony
+- **NEW:** paws
+- **NEW:** rope
 ## OWNER FUNCTIONS
 ### Basic
 - note //Note: this attaches a note anyone can read to the wearer
