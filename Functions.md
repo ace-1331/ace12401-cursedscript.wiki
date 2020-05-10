@@ -103,6 +103,7 @@
 - clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
 - **NEW INTENSE V:** -restrainedspeech //Note: toggles restrained speech mode
+- **NEW INTENSE V:** -self //Note: changes the way %self% tags are replaced by a given text (default is "I") (restrained speech)
 - **NEW INTENSE V:** -target [id] [target] //Note: adds a target with the given id (restrained speech)
 - **NEW INTENSE V:** -sentence [id] [sentence] //Note: adds a sentence with the given id (restrained speech)
 - **NEW INTENSE V:** -listsentences //Note: shows the sentence and target ids of the wearer (restrained speech)
