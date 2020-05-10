@@ -19,6 +19,7 @@
 - configreport
 - shownicknames
 - speechreport
+- **NEW:** listsentences
 ### Configurations
 - **NEW:** wardrobev2 //Note: this enables the enhanced appearance menu
 - **NEW:** isclassic //Note: The curse will send messages containing transgressions along with the punishment
@@ -31,6 +32,8 @@
 - identifier [new identifier]
 - punishmentcolor [#colorcode]
 - **NEW:** savecolors //Note: this save your current colors to have the curse reapply them
+### Speech 
+- **NEW:** talk [target id] [sentence id] //Note: use this command to talk in restrained speech mode with the allowed targets and sentences.
 ### Other
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
@@ -102,6 +105,10 @@
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
+- **NEW INTENSE V:** -restrainedspeech //Note: toggles restrained speech mode
+- **NEW INTENSE V:** -target [id] [target] //Note: adds a target with the given id (restrained speech)
+- **NEW INTENSE V:** -sentence [id] [sentence] //Note: adds a sentence with the given id (restrained speech)
+- **NEW INTENSE V:** -listsentences //Note: shows the sentence and target ids of the wearer (restrained speech)
 - **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: fullmute //Note: blocks the wearer from sending normal chat messages
