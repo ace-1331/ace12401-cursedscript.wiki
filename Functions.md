@@ -2,7 +2,7 @@
 ***
 
 # All functions
-**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release**
+**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release. Use #name help command to see the commands available in your version**
 
 **Note: most functions are meant to be switches, calling it again with the same parameter will turn it off**
 
