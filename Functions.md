@@ -21,7 +21,7 @@
 - **NEW:** wardrobev2 //Note: this enables the enhanced appearance menu
 - **NEW:** isclassic //Note: The curse will send messages containing transgressions along with the punishment
 - issilent //Note: all curse messages will be silent and only shown to the wearer
-- forwardall //Note: all sent whispers will be displayed to you.
+- forwardall //Note: all whispers *sent by the curse* will be displayed to you.
 - blacklist [a member number] //Note: this blacklist is strictly for the curse and is different than the in-club one
 - mistress [a member number]
 - owner [a member number] //Note: your official owner in the club is an owner by default on load
