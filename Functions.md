@@ -44,6 +44,7 @@
 - asylumtimeleft
 - help
 - readnote
+- **NEW:** sendnote //Note: attaches a note to the wearer so the owners can read them
 - **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
 - **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
 - **Intense mode**: allownickname
@@ -81,8 +82,10 @@
 - panties 
 - screws 
 - pony
-- **NEW:** paws
-- **NEW:** rope
+- paws
+- rope
+- **NEW:** maiduniform
+- **NEW:** doublegag
 ## OWNER FUNCTIONS
 ### Basic
 - note //Note: this attaches a note anyone can read to the wearer
@@ -90,8 +93,10 @@
 - asylum [nb of hours] //Note: can be decimal or negative
 - owner [a member number]
 ### Configurations
+- **NEW:** guestnotes //Note: enable the ability for others to attach notes to the wearer
+- **NEW:** readnotes //Note: displays all the notes people attached to the wearer
 - **NEW:** fullpublic //Note: turns mistress functions into public functions
-- **NEW:** afk //Note: punishes the wearer for being afk if the afk timer is activated
+- afk //Note: punishes the wearer for being afk if the afk timer is activated
 - restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - disablepunishments //Note: disables the curse-given punishments
 - onlyonpresence //Note: disables the curse when your owner is not present
