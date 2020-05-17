@@ -29,6 +29,7 @@
 - identifier [new identifier]
 - punishmentcolor [#colorcode]
 - **NEW:** savecolors //Note: this save your current colors to have the curse reapply them
+- **NEW Intense mode**: capture //Note: enables the feature where others can capture you with the capture function
 ### Speech 
 - **NEW:** talk [target id] [sentence id] //Note: use this command to talk in restrained speech mode with the allowed targets and sentences.
 ### Other
@@ -48,6 +49,7 @@
 - **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
 - **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
 - **Intense mode**: allownickname
+- **NEW Intense mode**: capture //Note: captures the wearer if capture mode is on
 
 ## OWNER/MISTRESS FUNCTIONS
 ### Basic
