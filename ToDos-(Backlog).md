@@ -5,6 +5,8 @@ These are not priority items, but are in the backlog. If you want to contribute 
 ## Improvements:
 - **CHECK MSG ON reception INSTEAD**
 - **add option for choosing punishment preset**
+- **update warnings**
+- **special config page**
 
 ## FOR MORE CURSES:
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
@@ -15,6 +17,8 @@ These are not priority items, but are in the backlog. If you want to contribute 
 - ADD add titles dynamically and choose a name for enforced (major revamp)
 - ADD forced whitelist/friendlist
 - ADD reflect items mode
+- ADD forced words
+- ADD locked to rooms
 
 ## UTILITIES
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
@@ -22,3 +26,4 @@ These are not priority items, but are in the backlog. If you want to contribute 
 - ADD a timer option for curses (custom log)
 - ADD shared item/slots for multiple users whether they are owners/mistresses or not
 - ADD produce a report for the owner about the strikes
+- ADD selfbondage module
