@@ -1,5 +1,5 @@
 # All functions
-**Disclaimer: this list is kept up-to-date for the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on latest stable release. Use #name help command to see the commands available in your version**
+**Disclaimer: this list is kept up-to-date with the latest version, old versions may not contain the same commands. Other functions marked as new may still be in testing therefore not available on the latest stable release. Use the help command to see the commands available in your version**
 
 **Note: most functions are meant to be switches, calling it again with the same parameter will turn it off**
 
@@ -18,8 +18,8 @@
 - speechreport
 - **NEW:** listsentences
 ### Configurations
-- **NEW:** wardrobev2 //Note: this enables the enhanced appearance menu
-- **NEW:** isclassic //Note: The curse will send messages containing transgressions along with the punishment
+- wardrobev2 //Note: this enables the enhanced appearance menu
+- isclassic //Note: The curse will send messages containing transgressions along with the punishment
 - issilent //Note: all curse messages will be silent and only shown to the wearer
 - forwardall //Note: all whispers *sent by the curse* will be displayed to you.
 - blacklist [a member number] //Note: this blacklist is strictly for the curse and is different than the in-club one
@@ -28,7 +28,7 @@
 - commandchar [! / & / $ / #]
 - identifier [new identifier]
 - punishmentcolor [#colorcode]
-- **NEW:** savecolors //Note: this save your current colors to have the curse reapply them
+- savecolors //Note: this save your current colors to have the curse reapply them
 - **NEW Intense mode**: capture //Note: enables the feature where others can capture you with the capture function
 ### Speech 
 - **NEW:** talk [target id] [sentence id] //Note: use this command to talk in restrained speech mode with the allowed targets and sentences.
@@ -68,7 +68,7 @@
 - banword [the word itself] //Note: Don't forget to enable them first! (See command above)
 - banbegging [on/off]
 - banfirstperson [on/off]
-- **NEW:** contractions //Note: disabled the use of contractions like I'll, she'll won't.
+- contractions //Note: disabled the use of contractions like I'll, she'll won't.
 ### Curses
 - naked
 - vibes
@@ -86,8 +86,8 @@
 - pony
 - paws
 - rope
-- **NEW:** maiduniform
-- **NEW:** doublegag
+- maiduniform
+- doublegag
 ## OWNER FUNCTIONS
 ### Basic
 - note //Note: this attaches a note anyone can read to the wearer
@@ -95,6 +95,8 @@
 - asylum [nb of hours] //Note: can be decimal or negative
 - owner [a member number]
 ### Configurations
+- **NEW:** reminderinterval [seconds] //Note: there is a minimum of 1 minute between them
+- **NEW:** clearallreminders
 - **NEW:** guestnotes //Note: enable the ability for others to attach notes to the wearer
 - **NEW:** readnotes //Note: displays all the notes people attached to the wearer
 - **NEW:** fullpublic //Note: turns mistress functions into public functions
@@ -104,7 +106,7 @@
 - onlyonpresence //Note: disables the curse when your owner is not present
 - **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
 - **Intense mode**: maid //Note: Removes main hall maid release option
-- **NEW - Intense mode**: leash //Note: turns on "leashing" so any owner can triple beep the user to force-pull then into a room
+- Intense mode**: leash //Note: turns on "leashing" so any owner can triple beep the user to force-pull then into a room
 ### Speech
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
@@ -121,3 +123,5 @@
 - **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
 ### Curses
 - belt
+- **NEW:** reminders //Note: enables/disables current set of reminders
+- **NEW:** togglereminder [reminder] //Note: adds or removes a reminder from the list
