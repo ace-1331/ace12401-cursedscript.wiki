@@ -38,7 +38,7 @@
 - **Intense mode**: nickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
 - **Intense mode**: deletenickname [MemberNumber]
 
-## PUBLIC/MISTRESS/OWNER FUNCTIONS
+## PUBLIC (AND HIGHER PERMISSION LEVELS)
 - respect
 - punish
 - edge
@@ -51,7 +51,7 @@
 - **Intense mode**: allownickname
 - **NEW Intense mode**: capture //Note: captures the wearer if capture mode is on
 
-## OWNER/MISTRESS FUNCTIONS
+## MISTRESS (AND HIGHER PERMISSION LEVELS)
 ### Basic
 - kneel
 - savecolors //Note: this save your current colors to have the curse reapply them
