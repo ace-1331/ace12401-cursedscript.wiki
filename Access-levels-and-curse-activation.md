@@ -32,4 +32,6 @@
 
 **Club owner**: Only one person can fall into this category, the wearer's in-club owner. They have access to every function except wearer functions.
 
+**Private**: This level of permission includes the cursed one, aka the one running the script and the curse owners. 
+
 **Wearer**: The cursed one, aka the one running the script. They are restrained to their own few set of commands which are almost all configurations or reports. See the page about functions for more details.
