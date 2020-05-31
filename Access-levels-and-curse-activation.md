@@ -28,6 +28,8 @@
 
 **Mistresses**: They have power over the wearer and can activate various curses. They are one step below owners and have less "configuration" options for the wearer. See the page about functions for more details. An owner can turn mistress functions into public functions.
 
-**Owners**: They have full power over the wearer's curse. The only functions they do not have access to are the wearer functions. See the page about functions for more details.
+**Owners**: They have full power over the wearer's curse. The only functions they do not have access to are the wearer functions and the club owner functions. See the page about functions for more details.
+
+**Club owner**: Only one person can fall into this category, the wearer's in-club owner. They have access to every function except wearer functions.
 
 **Wearer**: The cursed one, aka the one running the script. They are restrained to their own few set of commands which are almost all configurations or reports. See the page about functions for more details.
