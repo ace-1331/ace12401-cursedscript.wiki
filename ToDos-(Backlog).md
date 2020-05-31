@@ -5,7 +5,6 @@ These are not priority items, but are in the backlog. If you want to contribute 
 ## Improvements:
 - **CHECK MSG ON reception INSTEAD**
 - **add option for choosing punishment preset**
-- **update warnings**
 - **special config page**
 
 ## FOR MORE CURSES:
@@ -22,7 +21,6 @@ These are not priority items, but are in the backlog. If you want to contribute 
 
 ## UTILITIES
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
-- ADD random msg for the kneel and edge and punish instead of only one
 - ADD a timer option for curses (custom log)
 - ADD shared item/slots for multiple users whether they are owners/mistresses or not
 - ADD produce a report for the owner about the strikes
