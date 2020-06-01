@@ -9,15 +9,11 @@
 ### Information
 - help
 - showstrikes
-- showmistresses
-- showowners
-- showenforced
 - showblacklist
-- configreport
-- shownicknames
-- speechreport
-- **NEW:** listsentences
+- listsentences
 ### Configurations
+- **NEW** restraintvanish //Note: will make the curse remove restraints when item curses are disabled
+- **NEW** hidedisplay //Note: remove the display icons showing who wears the curse
 - wardrobev2 //Note: this enables the enhanced appearance menu
 - isclassic //Note: The curse will send messages containing transgressions along with the punishment
 - issilent //Note: all curse messages will be silent and only shown to the wearer
@@ -29,9 +25,9 @@
 - identifier [new identifier]
 - punishmentcolor [#colorcode]
 - savecolors //Note: this save your current colors to have the curse reapply them
-- **NEW Intense mode**: capture //Note: enables the feature where others can capture you with the capture function
+- **Intense mode**: capture //Note: enables the feature where others can capture you with the capture function
 ### Speech 
-- **NEW:** talk [target id] [sentence id] //Note: use this command to talk in restrained speech mode with the allowed targets and sentences.
+- talk [target id] [sentence id] //Note: use this command to talk in restrained speech mode with the allowed targets and sentences.
 ### Other
 - draw [nb of cards] [players] //Note: cards will be drawn in turns, not all at once for each player
 - shuffle
@@ -45,11 +41,11 @@
 - asylumtimeleft
 - help
 - readnote
-- **NEW:** sendnote //Note: attaches a note to the wearer so the owners can read them
+- sendnote //Note: attaches a note to the wearer so the owners can read them
 - **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
 - **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
 - **Intense mode**: allownickname
-- **NEW Intense mode**: capture //Note: captures the wearer if capture mode is on
+- **Intense mode**: capture //Note: captures the wearer if capture mode is on
 
 ## MISTRESS (AND HIGHER PERMISSION LEVELS)
 ### Basic
@@ -95,18 +91,18 @@
 - asylum [nb of hours] //Note: can be decimal or negative
 - owner [a member number]
 ### Configurations
-- **NEW:** reminderinterval [seconds] //Note: there is a minimum of 1 minute between them
-- **NEW:** clearallreminders
-- **NEW:** guestnotes //Note: enable the ability for others to attach notes to the wearer
-- **NEW:** readnotes //Note: displays all the notes people attached to the wearer
-- **NEW:** fullpublic //Note: turns mistress functions into public functions
+- **NEW Intense mode**: sensdep //Note: locks the wearer's settings to disable examine + total sensdep
+- reminderinterval [seconds] //Note: there is a minimum of 1 minute between them
+- clearallreminders
+- guestnotes //Note: enable the ability for others to attach notes to the wearer
+- readnotes //Note: displays all the notes people attached to the wearer
+- fullpublic //Note: turns mistress functions into public functions
 - afk //Note: punishes the wearer for being afk if the afk timer is activated
 - restrainplay //Note: this prevents the wearer from changing their mistresses/owners
 - disablepunishments //Note: disables the curse-given punishments
 - onlyonpresence //Note: disables the curse when your owner is not present
-- **Intense mode**: lockowner //Note: disables the ability to break a trial/collar
 - **Intense mode**: maid //Note: Removes main hall maid release option
-- Intense mode**: leash //Note: turns on "leashing" so any owner can triple beep the user to force-pull then into a room
+- **Intense mode**: leash //Note: turns on "leashing" so any owner can triple beep the user to force-pull then into a room
 ### Speech
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
@@ -123,5 +119,17 @@
 - **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
 ### Curses
 - belt
-- **NEW:** reminders //Note: enables/disables current set of reminders
-- **NEW:** togglereminder [reminder] //Note: adds or removes a reminder from the list
+- reminders //Note: enables/disables current set of reminders
+- togglereminder [reminder] //Note: adds or removes a reminder from the list
+## OWNERS/WEARER FUNCTIONS
+### Information
+- speechreport
+- showmistresses
+- showowners
+- showenforced
+- shownicknames
+- configreport
+## CLUB OWNER FUNCTIONS
+### Configurations
+- **Intense mode**: lockowner  //Note: disables the ability to break a trial/collar
+- **NEW Intense mode**: locknewlover  //Note: disables the ability to have new lovers
