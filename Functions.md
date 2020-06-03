@@ -3,7 +3,7 @@
 
 **Note: most functions are meant to be switches, calling it again with the same parameter will turn it off**
 
-**Old function names are still valid at the moment, though this list reflects the newer and shortened ones**
+**Note: for more on cursed item, check the wiki page on this topic**
 
 ## WEARER ONLY FUNCTIONS
 ### Information
@@ -12,6 +12,7 @@
 - showblacklist
 - listsentences
 ### Configurations
+- **NEW** eatcommands //Note: messages containing valid commands will not be shown in the wearer's chatlog
 - **NEW** restraintvanish //Note: will make the curse remove restraints when item curses are disabled
 - **NEW** hidedisplay //Note: remove the display icons showing who wears the curse
 - wardrobev2 //Note: this enables the enhanced appearance menu
@@ -65,7 +66,9 @@
 - banbegging [on/off]
 - banfirstperson [on/off]
 - contractions //Note: disabled the use of contractions like I'll, she'll won't.
+- **New** dolltalk 
 ### Curses
+- **New** curseitem [group] //Note: curse any item of a given group (see the wiki page on the topic for the list of groups)
 - naked
 - vibes
 - latex
@@ -107,17 +110,18 @@
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
 - entrymessage [sentence] //Note: all text after the word entrymessage will be taken
-- **NEW INTENSE V:** -restrainedspeech //Note: toggles restrained speech mode
-- **NEW INTENSE V:** -self //Note: changes the way %self% tags are replaced by a given text (default is "I") (restrained speech)
-- **NEW INTENSE V:** -target [id] [target] //Note: adds a target with the given id (restrained speech)
-- **NEW INTENSE V:** -sentence [id] [sentence] //Note: adds a sentence with the given id (restrained speech)
-- **NEW INTENSE V:** -listsentences //Note: shows the sentence and target ids of the wearer (restrained speech)
+- **INTENSE V:** -restrainedspeech //Note: toggles restrained speech mode
+- **INTENSE V:** -self //Note: changes the way %self% tags are replaced by a given text (default is "I") (restrained speech)
+- **INTENSE V:** -target [id] [target] //Note: adds a target with the given id (restrained speech)
+- **INTENSE V:** -sentence [id] [sentence] //Note: adds a sentence with the given id (restrained speech)
+- **INTENSE V:** -listsentences //Note: shows the sentence and target ids of the wearer (restrained speech)
 - **Intense mode**: forcedsay [sentence] //Note: all text after the word forcedsay will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: say [sentence] //Note: all text after the word say will be taken. Requires the wearer to be able to speak.
 - **Intense mode**: fullmute //Note: blocks the wearer from sending normal chat messages
 - **Intense mode**: enablesound
 - **Intense mode**: sound ["oink", "meow", etc.] //Note: each letter specified will require it to be in order in the sentence, any other letter won't be accepted. (It accepts .',!?-) 
 ### Curses
+- **New** clearcurses //Note: clears all curses
 - belt
 - reminders //Note: enables/disables current set of reminders
 - togglereminder [reminder] //Note: adds or removes a reminder from the list
