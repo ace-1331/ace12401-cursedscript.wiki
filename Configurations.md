@@ -9,5 +9,8 @@
 * Changing the character and name to be called by (ie: #ace to !bunny)
 * Forwarding all whispers sent to others to the wearer
 * Disabling the wearer from adding mistresses/owners
+* Toggling whether or not items should vanish when a curse is lifted
+* Toggling whether or not valid commands should be displayed to the wearer
+* Toggling the display of wearers (the "C")
 
 **Note: see configreport/cursereport commands for details about your configs**
