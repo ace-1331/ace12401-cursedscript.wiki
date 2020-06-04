@@ -4,4 +4,4 @@ In there, you can find information, toggle intense mode, wear the curse for the 
 
 Careful though, if I put a curse on you, you'll have to find someone to turn things around.
 
-I might feature more things in this room depending on where things go. For now, the the two main things it adds is the ability to reset the curse and some examples.
+I might feature more things in this room depending on where things go. For now, the two main things it adds is the ability to reset the curse and some examples.
