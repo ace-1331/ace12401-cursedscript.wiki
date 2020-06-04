@@ -71,7 +71,6 @@
 - **New** curseitem [group] //Note: curse any item of a given group (see the wiki page on the topic for the list of groups)
 - naked
 - vibes
-- latex
 - collar
 - mute
 - mittens
@@ -82,10 +81,7 @@
 - dildogag
 - panties 
 - screws 
-- pony
 - paws
-- rope
-- maiduniform
 - doublegag
 ## OWNER FUNCTIONS
 ### Basic
