@@ -4,5 +4,3 @@ Don't hesitate to send a message to ace (12401) / Ace__#5558 if you encounter is
 **You are responsible for what happens on your account when using third party scripts and extensions.**
 
 Use this extension with maturity, be careful, watch for updates and have fun!
-
-Do **#name tip** in chat when you activate the curse to get tips.
