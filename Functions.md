@@ -24,7 +24,6 @@
 - owner [a member number] //Note: your official owner in the club is an owner by default on load
 - commandchar [! / & / $ / #]
 - identifier [new identifier]
-- punishmentcolor [#colorcode]
 - savecolors //Note: this save your current colors to have the curse reapply them
 - **Intense mode**: capture //Note: enables the feature where others can capture you with the capture function
 ### Speech 
