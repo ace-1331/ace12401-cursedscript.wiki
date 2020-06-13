@@ -1,6 +1,6 @@
 # Todo:
 
-These are not priority items, but are in the backlog. If you want to contribute and do one of these, feel free to ask me first.
+These are not priority items, but are in the backlog. If you want to contribute and do one of these, feel free to ask me first. Also, feel free to suggest anything else.
 
 ## Improvements:
 - **CHECK MSG ON reception INSTEAD**
@@ -17,10 +17,9 @@ These are not priority items, but are in the backlog. If you want to contribute 
 - ADD reflect items mode
 - ADD forced words
 - ADD locked to rooms
+- ADD trigger word
 
 ## UTILITIES
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
-- ADD a timer option for curses (custom log)
-- ADD shared item/slots for multiple users whether they are owners/mistresses or not
+- ADD wearers comm to display whos owner/mistress/blacklisted/enforced, etc
 - ADD produce a report for the owner about the strikes
-- ADD selfbondage module
