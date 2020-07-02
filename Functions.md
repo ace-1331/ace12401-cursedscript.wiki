@@ -7,14 +7,14 @@
 
 ## WEARER ONLY FUNCTIONS
 ### Information
-- **New** tip //Note: gives an unseen tip from the tip list
-- **New** tip reset //Note: re-enables all tips
+- **NEW** tip //Note: gives an unseen tip from the tip list
+- **NEW** tip reset //Note: re-enables all tips
 - help
 - showstrikes
 - showblacklist
 - listsentences
 ### Configurations
-- **New** quickban //Note: bans all known trolls and players in your blacklist from the current room if you are an admin
+- quickban //Note: bans all known trolls and players in your blacklist from the current room if you are an admin
 - eatcommands //Note: messages containing valid commands will not be shown in the wearer's chatlog
 - restraintvanish //Note: will make the curse remove restraints when item curses are disabled
 - hidedisplay //Note: remove the display icons showing who wears the curse
@@ -38,9 +38,10 @@
 - **Intense mode**: deletenickname [MemberNumber]
 
 ## PUBLIC (AND HIGHER PERMISSION LEVELS)
-- **New** orgasmcount
+- **NEW**  orgasmcount
 - respect
-- punish
+- punish //Note: adds strikes
+- **NEW** reward //Note: removes strikes
 - edge
 - asylumtimeleft
 - help
@@ -49,7 +50,7 @@
 - **Intense mode**: nickname [Name] //Note: anyone can change their name back if they dislike what was given to them
 - **Intense mode**: blocknickname //Note: when you delete your own nickname, it blocks anyone from changing it again unless you allow it with the function down under
 - **Intense mode**: allownickname
-- **NEW Intense mode**: respectnickname
+- **Intense mode**: respectnickname
 - **Intense mode**: capture //Note: captures the wearer if capture mode is on
 
 ## MISTRESS (AND HIGHER PERMISSION LEVELS)
@@ -63,8 +64,8 @@
 - enforce [a member number]
 - public //Note: disables the public from using public functions
 - deactivateonpresence [on/off] //Note: lifts all restrictions to allow for normal play while your mistress is there
-- **NEW** mtitle [number(optional)] [title to add/remove] //Note: adds a custom title for the given number in the list
-- **NEW** mtitle [respectnickname] //Note: toggle enforced for the nickname
+- mtitle [number(optional)] [title to add/remove] //Note: adds a custom title for the given number in the list
+- mtitle [respectnickname] //Note: toggle enforced for the nickname
 - **Intense mode**: mnickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
 ### Speech
 - speech //Note: enables the word bans in place
@@ -77,6 +78,7 @@
 - curseitem [group] //Note: curse any item of a given group (see the wiki page on the topic for the list of groups)
 - **NEW** curseitem [group] [nb of hours] //Note: Curses a group for a given time (1 minute to 7 days)
 - naked
+- **NEW** clothed //Note: toggles off all clothing curses to reverse the naked command
 - vibes
 - collar
 - mute
@@ -90,13 +92,18 @@
 - screws 
 - paws
 - doublegag
+### Configurations
+- **NEW** loadpresetcurses [name] //Note: toggles on the cursed *groups* from the preset to the currently worn items
+- **NEW** loadpreset [name] //Note: toggles on the cursed **items** from the preset
+- **NEW** savepreset [name] //Note: saves the current item curses as a preset
 ## OWNER FUNCTIONS
 ### Basic
 - note //Note: this attaches a note anyone can read to the wearer
 - **Intense mode**: onickname [MemberNumber] [Name] //Note: owners have priority over other nicknames
 - asylum [nb of hours] //Note: can be decimal or negative
+- **NEW** sendasylum //Note: if the patient has time left on her timer, you can send her to the asylum entrance this way
 - owner [a member number]
-- **NEW** otitle [Number] [Title]
+- otitle [Number] [Title]
 ### Configurations
 - **New** resetorgasmcount
 - **Intense mode**: sensdep //Note: locks the wearer's settings to disable examine + total sensdep
@@ -114,6 +121,7 @@
 - **New Intense mode:** preventdc //Note: prevents the wearer from being able to reload to the main hall when tied inside a room (if the room exists after reloading)
 - **New Intense mode:** meterlocked //Note: locks the arousal meter to automatic mode
 - **New Intense mode:** meteroff //Note: locks the arousal meter to off mode (with or without activity)
+- **New Intense mode:** blockooc //Note: prevents the wearer from using OOC in normal chat messages (allows whispers and emotes)
 ### Speech
 - enforceentrymessage //Note:  Requires the wearer to be able to speak normally. Be mindful of banned words.
 - clearwords
@@ -151,10 +159,11 @@
 - showenforced
 - shownicknames
 - configreport
+- **NEW** listpresets
 ## CLUB OWNER FUNCTIONS
 ### Configurations
-- **New** ctitle [Number] [Title]
+- ctitle [Number] [Title]
 - **New** looseowner //Note: Enables access to built-in club rules for curse owners
-- **New Intense mode:** locknewsub //Note: prevents the wearer from collaring new subs
+- Intense mode: locknewsub //Note: prevents the wearer from collaring new subs
 - **Intense mode**: lockowner  //Note: disables the ability to break a trial/collar
 - **Intense mode**: locknewlover  //Note: disables the ability to have new lovers
