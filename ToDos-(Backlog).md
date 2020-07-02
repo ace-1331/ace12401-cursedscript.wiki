@@ -10,7 +10,6 @@ These are not priority items, but are in the backlog. If you want to contribute 
 
 ## FOR MORE CURSES:
 - ADD speech restriction: no shouting or lessened shouting (!!/caps)
-- ADD speech restriction: name must come with insult/negative prefix
 - ADD restricted sub mode: ask to leave, stand, change clothes or touch someone. (rests on room enter, detects answer, must have at least one other in the room)
 - ADD forced whitelist/friendlist
 - ADD reflect items mode
@@ -18,8 +17,7 @@ These are not priority items, but are in the backlog. If you want to contribute 
 - ADD locked to rooms
 - ADD trigger word
 - ADD singled-out deaf mode
-- ADD  gagged ooc
-- ADD  pacifist mode
+- ADD pacifist mode
 
 ## UTILITIES
 - ADD wearer links (COMM IN WHISPERS/or listen to chat char): double dildo, taken leash, double gags, ropes , chains
