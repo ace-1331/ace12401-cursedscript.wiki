@@ -1,7 +1,7 @@
 Welcome to the curse. This wiki here contains several useful pages to get a better feel for how it works.
 Don't hesitate to send a message to ace (12401) / Ace__#5558 if you encounter issues or if you have suggestion.
 
-**NEW!:** You can join the official discord server here:  [discord invite](https://discord.gg/9dtkVFP)
+You can join the official discord server here:  [discord invite](https://discord.gg/9dtkVFP)
 
 **You are responsible for what happens on your account when using third party scripts and extensions.**
 
