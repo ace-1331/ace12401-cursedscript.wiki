@@ -53,7 +53,6 @@ These functions are for basic settings and information options and are mostly We
 | savecolors | Setting | Saves the colors used in all slots for when the curse reapply items |  |  | Wearer, Mistress |
 | capture | Setting | Activates the capacity to be captured when used by the wearer, or starts a capture by others. When captured, you cannot leave a room for 5 minutes, and the one that captured you can summon you by beeping you from another room. Default: OFF |  | X | Wearer |
 | clearcurses | Action | Removes all curses on the bearer, allowing to start from a clean slate |  |  | Owner |
-| wardrobev2 | Setting | Gives access to the enhanced appearance menu. May break with wardrobe screen update. Default: OFF | 🌟 |  | Wearer |
 | commandsv2 | Setting | Gives access to the enhanced commands with better \help. Default: OFF | | X | Wearer |
 | hidehelp | Setting | Removes the help message you see on every login. Default: OFF |  |  | Wearer |
 
@@ -156,7 +155,6 @@ Rules that the wearer must follow can be set with those commands. Speech related
 | deafimmune [ID] | Setting | Bypass deafness for the targeted person, allowing to simulate, for instance, communication via earbuds |  |  | Mistress |
 | norescue | Setting | Blocks access to the maid service and other methods of getting free | 🌟 | X | Owner |
 | leash | Setting | Toggle to allow for leashing. A leashed curse bearer can be called by an owner by beeping her three time, moving her from another room. Note that the leashed character need to be able to join the room | 🌟 | X | Owner |
-| preventdc | Setting | When disconnecting, if the room the character was is still existing and can be joined, the character will be pulled back in it immediately, preventing fleeing altogether |  | X | Owner |
 | meterlocked | Setting | Sets the arousal meter to automatic, preventing manual control |  | X | Owner |
 | meteroff | Setting | Removes the arousal meter entirely |  | X | Owner |
 | secretorgasm | Setting | Hides the arousal meter from the cursed person, without deactivating it | | X | Owner |
@@ -265,9 +263,9 @@ As a reminder, you use a command with #[Name of the person you are whispering to
 
 We assume you are using Intense mode, as the more complex functions tends to require it. You can read these examples even if you do not plan on using intense mode.
 
-#Target wardrobev2
+#Target forwardall
 
-This function should be used by Target. This gives access to an upgraded wardrobe, and is the typical example of a toggle function. Using it again will remove access to it. But really, this alone is a good enough reason to use the curse.
+This function should be used by Target. This option makes it so the curse sends you a copy of every sent whisper. Using the command again will toggle it off
 
 
 **#Target owner [ID]**
